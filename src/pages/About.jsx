@@ -15,7 +15,7 @@ const About = () => {
       <Introduction />
 
       {/* Team Preview Section */}
-      <TeamPreview />
+      {/* <TeamPreview /> */}
 
       {/* Stats Section - Hidden as per client request */}
       {/* <StatsSection /> */}

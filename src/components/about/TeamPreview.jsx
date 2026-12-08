@@ -6,6 +6,7 @@ import architImage from '../../images/about us images/CA ARCHIT SAXENA.jpeg';
 import anujImage from '../../images/about us images/CA ANUJ JAIN.jpeg';
 import sakshiImage from '../../images/about us images/CA SAKSHI AGRAWAL.jpeg';
 import sudeepImage from '../../images/about us images/CA Sudeep Moitra.png';
+import { FaLinkedin } from 'react-icons/fa';
 
 const TeamPreview = () => {
   const [activeCard, setActiveCard] = useState(null);
@@ -21,8 +22,8 @@ const TeamPreview = () => {
       linkedin: "#",
       briefProfile: [
         "Founded the firm in 1993 and built one of Central India's most credential-rich audit practices.",
-        "CISA (ISACA, USA) and FAFD certified with deep expertise in IT controls and forensic investigations.",
-        "Led statutory bank audits, high-stakes forensic assignments, and governance advisory over three decades."
+        "Holds the CISA certification from ISACA, USA - a globally recognized credential for IT systems, controls, and processes evaluation.",
+        "FAFD-certified (Forensic Accounting and Fraud Detection) with deep experience in investigating financial fraud and tracing misappropriate funds."
       ]
     },
     {
@@ -32,25 +33,25 @@ const TeamPreview = () => {
       qualifications: ["B.Com", "FCA", "DISA (ICA)", "CCAB"],
       experience: "21+ years specializing in Statutory Audit, System Audit, and Bank Audit",
       image: sudeepImage,
-      linkedin: "#",
+      linkedin: "https://www.linkedin.com/company/a-v-m-s-associates/",
       briefProfile: [
-        "Fellow of ICAI with 21+ years in statutory, system, and bank audit assignments.",
-        "DISA qualified with extensive public sector banking exposure across branch and enterprise levels.",
-        "Strong command over LFAR expectations, RBI compliance frameworks, and control reviews."
+        "Specialized in Long-Form Audit Report (LFAR) for credit, investment, and treasury operations.",
+        "Expert in examining lending decisions, KYC compliance, bank-wide MIS systems, and RBI compliance frameworks.",
+        "Deep understanding of Reserve Bank of India's Master Directions on Statutory Central Auditors and Branch Auditors."
       ]
     },
     {
       id: 3,
-      name: "CA Sakshi Shrivastava",
+      name: "CA Sakshi Agrawal",
       role: "Partner",
       qualifications: ["B.Com", "FCA", "CCAB"],
       experience: "Expert in Income Tax Advisory, GST Compliance, and Corporate Law",
       image: sakshiImage,
-      linkedin: "#",
+      linkedin: "https://www.linkedin.com/company/a-v-m-s-associates/",
       briefProfile: [
-        "Fellow of ICAI with over 11 years in corporate law, GST advisory, and assurance.",
-        "Leads end-to-end compliance under the Companies Act, including MCA filings and governance documentation.",
-        "Advises across GST lifecycle including returns, reconciliations, notices, and appellate matters."
+        "Expert in Companies Act, 2013 compliance including Form AOC-4 and Form MGT-7",
+        "Full GST compliance cycle under CGST Act, 2017: registration, monthly returns (GSTR-1, GSTR-3B), annual returns",
+        "Handles GSTR-9, GSTR-9C reconciliation, ITC reconciliation against GSTR-2B, and e-invoicing compliance"
       ]
     },
     {
@@ -60,25 +61,25 @@ const TeamPreview = () => {
       qualifications: ["B.Com", "ACA"],
       experience: "Expert in due diligence, corporate restructuring, and M&A advisory",
       image: architImage,
-      linkedin: "#",
+      linkedin: "https://www.linkedin.com/in/ca-archit-saxena-430814282",
       briefProfile: [
-        "Focuses on internal audit, statutory audit, and project evaluation with a risk-based approach.",
-        "Aligns audit scope to real client risk and works across frameworks like GFR, CAG, and procurement norms.",
-        "Delivers practical management-focused reports through strong deviation and control analysis."
+        "Expertise in preparation of CMA data, projected financial statements, and detailed project reports to facilitate bank funding and strengthen financial planning.",
+        "Providing Professional assistance in company formation, ROC filings, annual compliance, and all matters related to MCA regulations",
+        "End-to-end services including income tax planning, return filing, assessment handling, and representation before authorities."
       ]
     },
     {
       id: 5,
-      name: "CA Anuj Shrivastava",
+      name: "CA Anuj Jain",
       role: "Partner",
       qualifications: ["B.Com", "ACA", "DISA (ICA)", "AICA Level-1"],
       experience: "Specialist in Tax Planning, Compliance, and Financial Advisory Services",
       image: anujImage,
       linkedin: "https://www.linkedin.com/in/ca-anuj-jain-182591225",
       briefProfile: [
-        "Combines income tax expertise with a technology-oriented audit and analytics approach.",
-        "Advises individuals, HUFs, firms, LLPs, and companies under Income Tax Act obligations.",
-        "Supports ITR, TDS, advance tax, Section 44AB tax audits, and representation before tax authorities."
+        "Provides comprehensive income tax advisory services to individuals, HUFs, partnership firms, LLPs, and companies under the Income-tax Act, 2025.",
+        "Represents clients before income tax authorities, including ITO, ACIT, DCIT, and CIT(A), in assessment and scrutiny proceedings.",
+        "Leverages data analytics capabilities, supported by DISA and AICA Level-1 certifications, to analyze large transactional datasets and enhance audit effectiveness."
       ]
     },
     {
@@ -90,9 +91,9 @@ const TeamPreview = () => {
       image: vinamraImage,
       linkedin: "https://www.linkedin.com/in/ca-vinamra-shrivastava-422ab6165",
       briefProfile: [
-        "Leads management audit and enterprise risk reviews with focus on operational reality.",
-        "Tests whether controls work in practice and identifies policy-vs-execution gaps.",
-        "Core strength in stock audits, including verification of inventory existence, valuation, and condition."
+        "Specializes in stock audits in connection with bank financing against inventory",
+        "Performs stock audits in accordance with RBI guidelines for clients across manufacturing, trading, and agribusiness sectors.",
+        "Undertakes management audits focused on assessing operational efficiency and control effectiveness."
       ]
     }
   ];
@@ -126,8 +127,8 @@ const TeamPreview = () => {
               viewport={{ once: true, amount: 0.1 }}
               transition={{ delay: index * 0.1, duration: 0.5 }}
               whileHover={{ y: -8, transition: { duration: 0.25 } }}
-              onHoverStart={() => setActiveCard(member.id)}
-              onHoverEnd={() => setActiveCard(null)}
+              // onHoverStart={() => setActiveCard(member.id)}
+              // onHoverEnd={() => setActiveCard(null)}
               className="relative h-[480px] md:h-[500px]"
               style={{ perspective: '1800px' }}
             >
@@ -154,6 +155,16 @@ const TeamPreview = () => {
                 >
                   <div className="absolute inset-x-0 top-0 h-2 bg-gradient-to-r from-[#1B6575] via-[#3FAFBF] to-[#3FAFBF]" />
                   <div className="p-6 h-full flex flex-col items-center justify-center text-center">
+                    {member.linkedin && member.linkedin !== "#" && (
+  <a
+    href={member.linkedin}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="absolute top-4 right-4 z-10 bg-white p-2 rounded-full shadow-md hover:scale-110 transition-all duration-300"
+  >
+    <FaLinkedin className="text-[#0077B5] text-lg" />
+  </a>
+)}
                     <div className="h-1/2 aspect-square rounded-2xl overflow-hidden border-[3px] shadow-xl mb-4" style={{ borderColor: '#1B6575' }}>
                       <img
                         src={member.image}
@@ -188,11 +199,14 @@ const TeamPreview = () => {
                     <h3 className="text-2xl font-bold leading-tight mb-2 text-white">{member.name}</h3>
                     <p className="text-sm font-semibold text-white/90 mb-3">{member.role}</p>
 
-                    <div className="space-y-2 text-[13px] leading-relaxed max-w-[92%]">
-                      {member.briefProfile.map((line, idx) => (
-                        <p key={idx} className="text-white">{line}</p>
-                      ))}
-                    </div>
+                    <ul className="space-y-2 text-[13px] leading-relaxed max-w-[92%] text-left">
+  {member.briefProfile.map((line, idx) => (
+    <li key={idx} className="flex items-start gap-2">
+      <span className="text-green-300 mt-[2px]">✔</span>
+      <span>{line}</span>
+    </li>
+  ))}
+</ul>
                   </div>
                 </div>
               </motion.div>

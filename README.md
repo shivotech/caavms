@@ -111,7 +111,7 @@ To enable contact form email functionality:
 
 ## 🌐 Contact Details
 
-- **Email**: ca.avms@gmail.com
+- **Email**: contact@caavms.com
 - **Phone**: 0755-2555642
 - **Mobile**: +91-7222909440
 - **LinkedIn**: linkedin.com/company/a-v-m-s-associates

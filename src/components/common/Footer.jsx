@@ -161,8 +161,8 @@ const Footer = () => {
               </li>
               <li className="flex items-center transition-colors duration-300">
                 <FaEnvelope className="mr-3 flex-shrink-0" style={{ color: '#3FAFBF' }} />
-                <a href="mailto:ca.avms@gmail.com" className="text-neutral-darkest hover:text-secondary-500">
-                  ca.avms@gmail.com
+                <a href="mailto:contact@caavms.com" className="text-neutral-darkest hover:text-secondary-500">
+                  contact@caavms.com
                 </a>
               </li>
               <li className="flex items-center transition-colors duration-300">
@@ -205,6 +205,7 @@ const Footer = () => {
           <p className="mt-2 text-neutral-darkest">
             Empowering businesses with trusted financial expertise since 1993
           </p>
+          <p>Technology Partner <a href='https://doitrocket.com/' target='_blank'>Doitrocket</a></p>
         </motion.div>
       </div>
     </footer>

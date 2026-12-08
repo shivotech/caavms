@@ -34,7 +34,10 @@ const AboutPreview = () => {
           </motion.div>
 
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 bg-gradient-to-r from-primary-900 via-primary-700 to-primary-600 bg-clip-text text-transparent leading-tight">
-            About AVMS & Associates
+            About AVMS{" "}
+  <span style={{ fontFamily: '"Poppins", sans-serif' }}>
+    &
+  </span>{" "}Associates
           </h2>
 
           <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-8 max-w-3xl mx-auto">

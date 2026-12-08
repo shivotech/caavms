@@ -24,7 +24,7 @@ const Header = () => {
             {/* Left Side - Address */}
             <div className="flex items-center gap-2">
               <FaMapMarkerAlt className="text-base" style={{ color: '#3FAFBF' }} />
-              <span>163, Rama Complex, MP Nagar Zone 1, Bhopal</span>
+              <span>3rd Floor 163, Rama Complex S-1, Near Axis Bank, Zone-1, MP Nagar, Bhopal</span>
             </div>
 
             {/* Right Side - Info Items */}
@@ -48,8 +48,8 @@ const Header = () => {
               {/* Email */}
               <div className="flex items-center gap-2">
                 <FaEnvelope className="text-base" style={{ color: '#3FAFBF' }} />
-                <a href="mailto:rohit@jainrs.com" className="text-white hover:text-gray-200 transition-colors">
-                  rohit@jainrs.com
+                <a href="mailto:contact@caavms.com" className="text-white hover:text-gray-200 transition-colors">
+                  contact@caavms.com
                 </a>
               </div>
 
@@ -108,7 +108,10 @@ const Header = () => {
             />
             <div className="flex flex-col leading-tight">
               <span className="text-base sm:text-lg lg:text-[24px] font-bold group-hover:opacity-90 transition-all duration-300" style={{ fontFamily: '"Playfair Display", serif', letterSpacing: '0.04em', color: '#1B6575' }}>
-                AVMS & ASSOCIATES LLP
+                AVMS{" "}
+  <span style={{ fontFamily: '"Poppins", sans-serif' }}>
+    &
+  </span>{" "}ASSOCIATES LLP
               </span>
               <span className="text-[11px] sm:text-sm lg:text-[17px] font-semibold tracking-wide lg:tracking-[0.2em] whitespace-nowrap" style={{ color: '#1B6575' }}>
                 CHARTERED ACCOUNTANTS

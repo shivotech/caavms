@@ -14,13 +14,14 @@ const MobileMenu = () => {
   const navLinks = [
     { path: '/', label: 'Home' },
     { path: '/about', label: 'About Us' },
+        { path: '/our-team', label: 'Our Team' },
   ];
 
   const navLinksAfterServices = [
-    { path: '/our-team', label: 'Our Team' },
+
     { path: '/photo-gallery', label: 'Photo Gallery' },
     { path: '/careers', label: 'Careers' },
-    { path: '/contact', label: 'Contact' },
+    { path: '/contact', label: 'Contact Us' },
   ];
   
   const toggleMenu = () => {
@@ -240,7 +241,7 @@ const MobileMenu = () => {
                   <FaMapMarkerAlt className="mt-1.5" style={{ color: '#3FAFBF' }} />
                   <div>
                     <p className="font-semibold text-gray-900 mb-1.5">Bhopal Office</p>
-                    <p className="text-gray-600 leading-relaxed">163, Rama Complex, MP Nagar Zone 1, Bhopal</p>
+                    <p className="text-gray-600 leading-relaxed">3rd Floor 163, Rama Complex S-1, Near Axis Bank, Zone-1, MP Nagar, Bhopal</p>
                   </div>
                 </div>
 
@@ -268,8 +269,8 @@ const MobileMenu = () => {
                   <FaEnvelope className="mt-1.5" style={{ color: '#3FAFBF' }} />
                   <div>
                     <p className="font-semibold text-gray-900 mb-1">Email</p>
-                    <a href="mailto:rohit@jainrs.com" className="text-primary-600 hover:text-primary-700 break-all">
-                      rohit@jainrs.com
+                    <a href="mailto:contact@caavms.com" className="text-primary-600 hover:text-primary-700 break-all">
+                      contact@caavms.com
                     </a>
                   </div>
                 </div>

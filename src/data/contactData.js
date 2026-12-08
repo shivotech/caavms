@@ -22,8 +22,8 @@ export const contactDetails = {
     displayMobile: "+91-7222909440"
   },
   email: {
-    primary: "ca.avms@gmail.com",
-    display: "ca.avms@gmail.com"
+    primary: "contact@caavms.com",
+    display: "contact@caavms.com"
   },
   social: {
     linkedin: {
@@ -60,9 +60,9 @@ export const contactMethods = [
   {
     id: 3,
     type: "Email",
-    value: "ca.avms@gmail.com",
+    value: "contact@caavms.com",
     icon: "FaEnvelope",
-    link: "mailto:ca.avms@gmail.com",
+    link: "mailto:contact@caavms.com",
     description: "Primary email for inquiries"
   },
   {

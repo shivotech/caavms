@@ -21,15 +21,15 @@ const Navbar = () => {
   }, [closeTimeout]);
   
   const navLinksBeforeServices = [
-    { path: '/', label: 'Home' },
-    { path: '/about', label: 'About Us' },
-  ];
+  { path: '/', label: 'Home' },
+  { path: '/about', label: 'About Us' },
+  { path: '/our-team', label: 'Our Team' },
+];
 
   const navLinksAfterServices = [
-    { path: '/our-team', label: 'Our Team' },
     { path: '/photo-gallery', label: 'Photo Gallery' },
     { path: '/careers', label: 'Careers' },
-    { path: '/contact', label: 'Contact' },
+    { path: '/contact', label: 'Contact Us' },
   ];
   
   const isActive = (path) => {

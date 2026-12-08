@@ -109,7 +109,7 @@ export const currentOpportunities = [
 export const howToApply = {
   heading: "How to Apply",
   description: "Send your resume and a brief note about yourself - what you have done, what you want to do, and why you think AVMS & Associates is the right place - to:",
-  email: "ca.avms@gmail.com",
+  email: "contact@caavms.com",
   mobile: "+91-7222909440",
   commitment: "We read every application personally. We will get back to you within a week. We promise good mentorship, serious work, and the opportunity to develop as a professional in one of the most respected accounting practices in Central India."
 };

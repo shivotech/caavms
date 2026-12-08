@@ -24,7 +24,10 @@ const Introduction = () => {
             className="text-center mb-12"
           >
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4" style={{ color: '#1B6575' }}>
-              About AVMS & Associates LLP Chartered Accountants
+              About AVMS{" "}
+  <span style={{ fontFamily: '"Poppins", sans-serif' }}>
+    &
+  </span>{" "}Associates LLP Chartered Accountants
             </h1>
             <div className="w-24 h-1 mx-auto mb-6" style={{ backgroundColor: '#3FAFBF' }}></div>
             <p className="text-lg md:text-xl" style={{ color: '#3FAFBF' }}>

@@ -373,7 +373,7 @@ const ContactForm = () => {
             <FaExclamationCircle className="text-red-600 text-xl flex-shrink-0" />
             <div>
               <p className="font-semibold text-red-800">Failed to Send Message</p>
-              <p className="text-sm text-red-700">Please try again or contact us directly at ca.avms@gmail.com</p>
+              <p className="text-sm text-red-700">Please try again or contact us directly at contact@caavms.com</p>
             </div>
           </motion.div>
         )}

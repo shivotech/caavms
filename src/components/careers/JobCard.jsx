@@ -38,7 +38,7 @@ const JobCard = ({ job }) => {
               <IconComponent className="text-3xl" />
             </div>
             <div className="flex-1">
-              <h3 className="text-2xl font-bold mb-2">{job.title}</h3>
+              <h3 className="text-2xl text-white font-bold mb-2">{job.title}</h3>
               <div className="flex flex-wrap gap-2">
                 <span className="bg-white/20 px-3 py-1 rounded-full text-sm backdrop-blur-sm">
                   {job.type}

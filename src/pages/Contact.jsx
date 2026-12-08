@@ -111,7 +111,7 @@ const Contact = () => {
             </div>
 
             {/* Location Details */}
-            <div className="mt-6 bg-white p-6 rounded-lg shadow-md">
+            {/* <div className="mt-6 bg-white p-6 rounded-lg shadow-md">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-2">City</h4>
@@ -126,7 +126,7 @@ const Contact = () => {
                   <p className="text-gray-600">Central India & Beyond</p>
                 </div>
               </div>
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </section>

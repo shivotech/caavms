@@ -69,7 +69,7 @@ export const contactFAQs = [
   {
     id: 1,
     question: "How can I contact AVMS & Associates in Bhopal?",
-    answer: "You can reach AVMS & Associates by telephone at 0755-2555642, by mobile at +91-7222909440, or by email at ca.avms@gmail.com. The firm is headquartered in Bhopal, Madhya Pradesh, and office hours are Monday to Saturday, 10:00 AM to 6:00 PM."
+    answer: "You can reach AVMS & Associates by telephone at 0755-2555642, by mobile at +91-7222909440, or by email at contact@caavms.com. The firm is headquartered in Bhopal, Madhya Pradesh, and office hours are Monday to Saturday, 10:00 AM to 6:00 PM."
   },
   {
     id: 2,
