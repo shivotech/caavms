@@ -85,7 +85,7 @@ const Hero = () => {
               className="text-sm md:text-base mb-10 lg:text-lg text-primary-500 font-medium tracking-wide"
               variants={itemVariants}
             >
-              <span className="font-semibold">H.O.:</span> 3rd Floor 163, Rama Complex S-1, Near Axis Bank, Zone-1, MP Nagar, Bhopal
+              <span className="font-semibold">Head Office:</span> Bhopal (M.P.) <span className="mx-3">|</span> <span className="font-semibold">Branch Office:</span> Rajkot (Gujrat)
             </motion.p>
 
             {/* Key Credentials Mini Cards - Hidden as per client request */}

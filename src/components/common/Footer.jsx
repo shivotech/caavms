@@ -54,20 +54,20 @@ const Footer = () => {
             <div className="flex items-center gap-3 mb-4">
               <img 
                 src={logo} 
-                alt="AVMS & Associates LLP Chartered Accountants Logo" 
+                alt="A V M S & Associates Chartered Accountants Logo" 
                 className="h-16 w-18 object-contain"
               />
               <div className="flex flex-col leading-tight">
-                <span className="text-sm lg:text-[15px] font-bold whitespace-nowrap" style={{ fontFamily: '"Playfair Display", serif', letterSpacing: '0.03em', color: '#1B6575' }}>
-                  AVMS & ASSOCIATES LLP
+                <span className="text-[18px] lg:text-[20px] font-bold whitespace-nowrap" style={{ fontFamily: '"Playfair Display", serif', letterSpacing: '0.08em', color: '#1B6575' }}>
+                  A V M S & ASSOCIATES
                 </span>
-                <span className="text-[10px] lg:text-[11px] font-semibold tracking-[0.12em] whitespace-nowrap" style={{ color: '#1B6575' }}>
+                <span className="text-[12px] lg:text-[14px] font-semibold tracking-[0.10em] whitespace-nowrap" style={{ fontFamily: '"Playfair Display", serif', color: '#1B6575' }}>
                   CHARTERED ACCOUNTANTS
                 </span>
               </div>
             </div>
             <p className="text-neutral-darkest text-sm leading-relaxed">
-              Bhopal, Madhya Pradesh, India
+              Rama Complex, 163, Zone-1, S-I, 3rd Floor, M.P. Nagar, Bhopal (M.P.) 462011
             </p>
             <div className="mt-4 flex items-start text-neutral-dark text-sm">
               <FaMapMarkerAlt className="mr-2 mt-1 flex-shrink-0" style={{ color: '#3FAFBF' }} />
@@ -201,11 +201,11 @@ const Footer = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.5, duration: 0.5 }}
         >
-          <p className="font-semibold" style={{ color: '#1B6575' }}>&copy; {new Date().getFullYear()} AVMS & Associates LLP Chartered Accountants. All rights reserved.</p>
+          <p className="font-semibold" style={{ color: '#1B6575' }}>&copy; {new Date().getFullYear()} A V M S & Associates Chartered Accountants. All rights reserved.</p>
           <p className="mt-2 text-neutral-darkest">
             Empowering businesses with trusted financial expertise since 1993
           </p>
-          <p>Technology Partner <a href='https://doitrocket.com/' target='_blank'>Doitrocket</a></p>
+          <p>Technology Partner <a href='https://shivotechitsolutions.com/' target='_blank'>ShivoTech IT Solutions</a></p>
         </motion.div>
       </div>
     </footer>

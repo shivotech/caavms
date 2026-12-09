@@ -5,7 +5,7 @@ export const aboutFAQs = [
   {
     id: 1,
     question: "When was AVMS & Associates established?",
-    answer: "AVMS & Associates was established in 1993 in Bhopal, Madhya Pradesh. The firm has been in continuous practice for over 30 years."
+    answer: "AVMS & Associates was established in 1993 in Bhopal, Madhya Pradesh. The firm has been in continuous practice for over 33 years."
   },
   {
     id: 2,

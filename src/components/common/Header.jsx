@@ -24,7 +24,7 @@ const Header = () => {
             {/* Left Side - Address */}
             <div className="flex items-center gap-2">
               <FaMapMarkerAlt className="text-base" style={{ color: '#3FAFBF' }} />
-              <span>3rd Floor 163, Rama Complex S-1, Near Axis Bank, Zone-1, MP Nagar, Bhopal</span>
+              <span>Rama Complex, 163, Zone-1, S-I, 3rd Floor, M.P. Nagar, Bhopal (M.P.) 462011</span>
             </div>
 
             {/* Right Side - Info Items */}
@@ -56,8 +56,8 @@ const Header = () => {
               {/* Phone */}
               <div className="flex items-center gap-2">
                 <FaPhone className="text-base" style={{ color: '#3FAFBF' }} />
-                <a href="tel:+919981416845" className="text-white hover:text-gray-200 transition-colors">
-                  +91 9981416845
+                <a href="tel:07552555642" className="text-white hover:text-gray-200 transition-colors">
+                  0755-2555642
                 </a>
               </div>
 
@@ -74,22 +74,22 @@ const Header = () => {
                 </button>
                 
                 {branchDropdownOpen && (
-                  <div
-                    onMouseEnter={() => setBranchDropdownOpen(true)}
-                    onMouseLeave={() => setBranchDropdownOpen(false)}
-                    className="absolute left-0 mt-2 w-40 bg-white text-gray-800 rounded-md shadow-lg py-1 z-50"
-                  >
-                    <div className="px-4 py-2 hover:bg-gray-100 cursor-pointer transition-colors" style={{ color: '#3FAFBF' }}>
-                      Indore
-                    </div>
-                    <div className="px-4 py-2 hover:bg-gray-100 cursor-pointer transition-colors" style={{ color: '#3FAFBF' }}>
-                      Mumbai
-                    </div>
-                    <div className="px-4 py-2 hover:bg-gray-100 cursor-pointer transition-colors" style={{ color: '#3FAFBF' }}>
-                      New Delhi
-                    </div>
-                  </div>
-                )}
+  <div
+    onMouseEnter={() => setBranchDropdownOpen(true)}
+    onMouseLeave={() => setBranchDropdownOpen(false)}
+    className="absolute left-0 mt-2 w-40 bg-white text-gray-800 rounded-md shadow-lg py-1 z-50"
+  >
+    {["Indore", "Mumbai", "New Delhi", "Rajkot (Gujrat)"].map((branch) => (
+      <div
+        key={branch}
+        className="px-4 py-2 hover:bg-gray-100 cursor-pointer transition-colors"
+        style={{ color: '#3FAFBF' }}
+      >
+        {branch}
+      </div>
+    ))}
+  </div>
+)}
               </div>
             </div>
           </div>
@@ -103,17 +103,14 @@ const Header = () => {
           <Link to="/" className="flex items-center gap-3 group">
             <img 
               src={logo} 
-              alt="AVMS & Associates LLP Chartered Accountants Logo" 
+              alt="A V M S & Associates Chartered Accountants Logo" 
               className="h-16 w-18 object-contain transition-transform duration-300 self-center"
             />
             <div className="flex flex-col leading-tight">
-              <span className="text-base sm:text-lg lg:text-[24px] font-bold group-hover:opacity-90 transition-all duration-300" style={{ fontFamily: '"Playfair Display", serif', letterSpacing: '0.04em', color: '#1B6575' }}>
-                AVMS{" "}
-  <span style={{ fontFamily: '"Poppins", sans-serif' }}>
-    &
-  </span>{" "}ASSOCIATES LLP
+              <span className="text-[18px] lg:text-[20px] font-bold whitespace-nowrap group-hover:opacity-90 transition-all duration-300" style={{ fontFamily: '"Playfair Display", serif', letterSpacing: '0.08em', color: '#1B6575' }}>
+                A V M S & ASSOCIATES
               </span>
-              <span className="text-[11px] sm:text-sm lg:text-[17px] font-semibold tracking-wide lg:tracking-[0.2em] whitespace-nowrap" style={{ color: '#1B6575' }}>
+              <span className="text-[12px] lg:text-[14px] font-semibold tracking-[0.10em] whitespace-nowrap" style={{ fontFamily: '"Playfair Display", serif', color: '#1B6575' }}>
                 CHARTERED ACCOUNTANTS
               </span>
             </div>

@@ -127,7 +127,7 @@ const WhyChooseUs = () => {
         >
           <div className="inline-block bg-gradient-to-r from-primary-700 via-primary-600 to-blue-700 text-white rounded-full px-8 py-4 shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300">
             <p className="text-lg font-semibold">
-              30+ Years of Professional Excellence | RBI & C&AG Empaneled | 23+ Industries Served
+              33+ Years of Professional Excellence | RBI & C&AG Empaneled | 23+ Industries Served
             </p>
           </div>
         </motion.div>

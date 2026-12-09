@@ -41,7 +41,7 @@ const CTASection = () => {
               Let's discuss how we can help your business with our professional services
             </p>
             <p className="text-lg text-blue-200">
-              30+ years of expertise at your service
+              33+ years of expertise at your service
             </p>
           </motion.div>
 

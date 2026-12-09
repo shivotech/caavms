@@ -1,0 +1,5 @@
+CA Dhaval Chabhadiya photograph supplied by the client has been added to:
+src/images/about us images/CA DHAVAL CHABHADIYA.jpeg
+It is wired into the shared team data, Our Team preview, and detailed Partners page.
+
+Build verification: npm ci did not complete within the available execution window, so npm run build could not be run. Run npm ci followed by npm run build before deployment.

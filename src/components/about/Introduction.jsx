@@ -24,10 +24,7 @@ const Introduction = () => {
             className="text-center mb-12"
           >
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4" style={{ color: '#1B6575' }}>
-              About AVMS{" "}
-  <span style={{ fontFamily: '"Poppins", sans-serif' }}>
-    &
-  </span>{" "}Associates LLP Chartered Accountants
+              About A V M S & Associates Chartered Accountants
             </h1>
             <div className="w-24 h-1 mx-auto mb-6" style={{ backgroundColor: '#3FAFBF' }}></div>
             <p className="text-lg md:text-xl" style={{ color: '#3FAFBF' }}>
@@ -52,7 +49,7 @@ const Introduction = () => {
 
                 <div className="space-y-6 text-justify">
                   <p className="text-base md:text-lg text-gray-700 leading-loose">
-                    AVMS & Associates LLP Chartered Accountants was founded with a clear vision to provide ethical, independent, and technically sound professional services. Over the past thirty years, the firm has evolved into a multidisciplinary advisory practice serving diverse sectors across India. From statutory audits of public sector banks to forensic system evaluations and corporate compliance advisory, our journey reflects continuous professional growth and adaptation.
+                    A V M S & Associates Chartered Accountants was founded with a clear vision to provide ethical, independent, and technically sound professional services. Over the past 33 years, the firm has evolved into a multidisciplinary advisory practice serving diverse sectors across India. From statutory audits of public sector banks to forensic system evaluations and corporate compliance advisory, our journey reflects continuous professional growth and adaptation.
                   </p>
 
                   <p className="text-base md:text-lg text-gray-700 leading-loose">

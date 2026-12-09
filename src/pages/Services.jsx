@@ -73,7 +73,7 @@ const Services = () => {
             <div className="w-24 h-1 mx-auto mb-6" style={{ backgroundColor: '#3FAFBF' }}></div>
             <p className="text-xl text-gray-700 leading-relaxed">
               Comprehensive accounting, audit, tax, and advisory services tailored to your business needs. 
-              Three decades of professional excellence across 22+ industries.
+              33 years of professional excellence across 22+ industries.
             </p>
           </motion.div>
         </div>

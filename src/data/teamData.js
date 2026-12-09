@@ -6,14 +6,15 @@ import vinamraImage from '../images/about us images/CA VINARMA SHRIVASTAVA.jpeg'
 import architImage from '../images/about us images/CA ARCHIT SAXENA.jpeg';
 import anujImage from '../images/about us images/CA ANUJ JAIN.jpeg';
 import sakshiImage from '../images/about us images/CA SAKSHI AGRAWAL.jpeg';
+import dhavalImage from '../images/about us images/CA DHAVAL CHABHADIYA.jpeg';
 
 export const firmInfo = {
   name: "AVMS & Associates",
   type: "Chartered Accountants",
   location: "Bhopal, Madhya Pradesh, India",
-  yearsOfExperience: "30+",
+  yearsOfExperience: "33+",
   industriesServed: "22+",
-  description: "AVMS & Associates is a professional chartered accountancy firm based in Bhopal, Madhya Pradesh, with more than thirty years of experience across audit, taxation, compliance, and financial advisory services.",
+  description: "AVMS & Associates is a professional chartered accountancy firm based in Bhopal, Madhya Pradesh, with more than thirty-three years of experience across audit, taxation, compliance, and financial advisory services.",
   approach: "Our approach is straightforward: do the work properly, document it thoroughly, communicate findings clearly, and stand behind what we certify. We do not issue qualified audit reports to please a client, and we do not look the other way when something does not reconcile.",
   specialization: "We are not a generalist practice trying to do everything. We have depth in specific areas — statutory audit for scheduled commercial banks, government and public sector audit, forensic investigations, GST compliance and litigation, income tax advisory, and corporate compliance under the Companies Act, 2013."
 };
@@ -26,9 +27,10 @@ export const teamMembers = [
     designation: "Founding Partner",
     membershipNo: "075270",
     qualifications: ["B.Sc.", "FCA", "DISA (ICA)", "CISA (USA)", "FAFD", "CCAB", "AICA Level-1", "Social Auditor"],
-    experienceYears: "30+",
+    location: "Bhopal (M.P.)",
+    experienceYears: "33+",
     contact: "+91-9827210226",
-    linkedin: null,
+    linkedin: "https://www.linkedin.com/in/anup-shrivastava-614801173?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     certifications: ["CISA", "FAFD"],
     certificationsFull: [
       {
@@ -59,35 +61,12 @@ export const teamMembers = [
     image: anupImage
   },
   {
-    id: 2,
-    name: "CA Sudeep Moitra",
-    designation: "Senior Partner",
-    membershipNo: "400340",
-    qualifications: ["B.Com", "FCA", "DISA (ICA)", "CCAB"],
-    experienceYears: "21+",
-    contact: "+91-9827016895",
-    linkedin: null,
-    specializations: [
-      "Statutory Audit",
-      "System Audit",
-      "Bank Audit"
-    ],
-    experience: "Statutory audit, system audit, and bank audit assignments for public sector banks",
-    expertise: [
-      "Primary domain in banking with statutory and concurrent audit assignments",
-      "Expert in examining lending decisions, KYC compliance, bank-wide MIS systems",
-      "Deep understanding of RBI's Master Directions on Statutory Central Auditors",
-      "Specialized in Long-Form Audit Report (LFAR) for credit, investment, treasury operations",
-      "Focus on internal controls to prevent errors, fraud, and regulatory lapses"
-    ],
-    image: null
-  },
-  {
     id: 3,
     name: "CA Sakshi Agrawal",
     designation: "Partner, Corporate Law, GST & Assurance",
     membershipNo: "427741",
     qualifications: ["B.Com", "FCA", "CCAB"],
+    location: "Bhopal (M.P.)",
     experienceYears: "11+",
     contact: "+91-8770044885",
     linkedin: null,
@@ -112,6 +91,7 @@ export const teamMembers = [
     designation: "Partner, Internal Audit & Project Evaluation",
     membershipNo: "471369",
     qualifications: ["B.Com", "ACA", "AICA Level-1"],
+    location: "Bhopal (M.P.)",
     experienceYears: "3+",
     contact: "+91-9806414224",
     linkedin: null,
@@ -131,7 +111,7 @@ export const teamMembers = [
       "Public procurement guidelines compliance",
       "Scheme-specific monitoring frameworks"
     ],
-    bio: "CA Archit Saxena focuses on internal audits, statutory audits, and project evaluations - assignments that require both technical audit discipline and a genuine understanding of how real organizations work. He brings a risk-based approach to every engagement: before designing the audit scope, he spends time understanding the client's specific risk landscape. That way, audit work is concentrated where the real exposures are, rather than spread thinly across everything.\n\nHis experience covers both government assignments and private sector work. Government audit assignments operate under a distinct framework - General Financial Rules (GFR), CAG audit standards, public procurement guidelines (CVC and CPPP requirements), and scheme-specific monitoring frameworks. Private sector assignments focus more on commercial risk, profitability drivers, internal controls over financial reporting, and operational efficiency.\n\nCA Archit's strength in deviation analysis - finding where actual outcomes differ from plans, targets, or budgets - makes his audit reports genuinely useful for management, not just for compliance. The best internal audit report is one that management reads, discusses, and acts on. That is the standard he aims for.",
+    bio: "Expertise in preparation of CMA data, projected financial statements, and detailed project reports to facilitate bank funding and strengthen financial planning.\n\nProviding professional assistance in company formation, ROC filings, annual compliance, and all matters related to MCA regulations.\n\nComprehensive professional support under Direct and Indirect Taxes Laws and Regulations, including Income Tax, GST, TDS, and other allied tax compliances.\n\nAdvisory and compliance support in Corporate Laws, Audit, and Regulatory Matters to facilitate business growth and ensure statutory compliance.",
     image: architImage
   },
   {
@@ -139,7 +119,8 @@ export const teamMembers = [
     name: "CA Anuj Jain",
     designation: "Partner, Income Tax, GST Audit & IT Systems",
     membershipNo: "457485",
-    qualifications: ["B.Com", "ACA", "DISA (ICA)", "AICA Level-1"],
+    qualifications: ["B.Com", "FCA", "DISA (ICA)", "AICA Level-1"],
+    location: "Bhopal (M.P.)",
     experienceYears: "4+",
     contact: "+91-6266395486",
     linkedin: "https://www.linkedin.com/in/ca-anuj-jain-182591225?utm_source=share_via&utm_content=profile&utm_medium=member_android",
@@ -156,6 +137,7 @@ export const teamMembers = [
       "Represents clients before ITO, ACIT, DCIT, and CIT(A) in assessment proceedings",
       "Uses data analysis to evaluate large transaction datasets with DISA and AICA Level-1"
     ],
+    bio: "He leads key audit, taxation, and advisory engagements at AVMS & Associates. His audit practice covers statutory audits, bank and concurrent audits, stock and receivable audits, internal audits, and IT system reviews for public sector banks, cooperative institutions, and corporate entities.\n\nA core area of his practice is GST compliance and litigation, where he represents clients before tax authorities and handles departmental notices, assessments, rectifications, and appellate proceedings.\n\nHe also works closely with startups and growing businesses, providing startup advisory and consultancy, income tax planning, financial structuring, and Detailed Project Reports (DPRs).\n\nFocused on practical, compliance-driven execution, he integrates technology and automation into audit and tax workflows to deliver clear, reliable outcomes for clients.",
     image: anujImage
   },
   {
@@ -163,8 +145,9 @@ export const teamMembers = [
     name: "CA Vinamra Shrivastava",
     designation: "Partner, Management Audit & Risk",
     membershipNo: "457411",
-    qualifications: ["B.Com", "ACA", "AICA Level-1"],
-    experienceYears: "4+",
+    qualifications: ["B.Com", "FCA", "AICA Level-1"],
+    location: "Bhopal (M.P.)",
+    experienceYears: "5+",
     contact: "+91-7987914958",
     linkedin: "https://www.linkedin.com/in/ca-vinamra-shrivastava-422ab6165",
     specializations: [
@@ -180,9 +163,28 @@ export const teamMembers = [
       "Management audit examining operational processes and control effectiveness",
       "Enterprise risk assessment and control gap analysis"
     ],
+    bio: "CA Vinamra Shrivastava is a Chartered Accountant with over 5 years of experience in audit, assurance, taxation and financial advisory. As a Partner at A V M S & Associates, he is involved in leading audit assignments and providing strategic taxation and regulatory advisory. His areas of expertise include statutory and internal audits, bank audits, GST and Income Tax matters, financial due diligence and risk assessment. With a strong understanding of regulatory frameworks and technology-driven accounting practices, he adopts a practical, solution-oriented approach. He is committed to professional integrity, quality service and building lasting client relationships.",
     image: vinamraImage
   }
-  
+  ,{
+    id: 7,
+    name: "CA Dhaval Chabhadiya",
+    designation: "Partner",
+    qualifications: ["B.Com", "M.Com", "ACA", "FAFD"],
+    location: "Rajkot (Gujrat)",
+    experienceYears: "",
+    linkedin: "https://www.linkedin.com/in/ca-dhaval-chabhadiya-096213138/",
+    specializations: ["Statutory, Tax, Internal & Bank Concurrent Audit", "Project Finance", "UAE VAT"],
+    experience: "Audit, taxation, project finance and UAE VAT services",
+    expertise: [
+      "Provides Statutory, Tax, Internal, and Bank Concurrent Audit services, including financial statement reviews, audit documentation, risk assessment, and regulatory compliance.",
+      "Assists clients with income tax and GST notices, assessment proceedings, scrutiny matters, and representation before relevant tax authorities, subject to applicable authorization.",
+      "Offers project finance consultancy, including CMA Data, financial projections and bank loan documentation.",
+      "UAE VAT return preparation, review, and filing, bookkeeping and accounting operations supported by professional expertise in audit."
+    ],
+    bio: "Provides Statutory, Tax, Internal, and Bank Concurrent Audit services, including financial statement reviews, audit documentation, risk assessment, and regulatory compliance. Assists clients with income tax and GST notices, assessment proceedings, scrutiny matters, and representation before relevant tax authorities, subject to applicable authorization. Offers project finance consultancy, including CMA Data, financial projections and bank loan documentation. Provides UAE VAT return preparation, review, and filing, bookkeeping and accounting operations supported by professional expertise in audit.",
+    image: dhavalImage
+  }
 ];
 
 export const leadPartner = teamMembers[0];

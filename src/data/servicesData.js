@@ -236,7 +236,7 @@ export const services = [
     slug: "consultancy",
     icon: "FaUserTie",
     shortDescription: "Business structuring, financial planning, due diligence, and strategic advisory",
-    description: "Beyond audit and compliance, businesses need guidance. How should a new business be structured for tax efficiency - as a proprietorship, a partnership, an LLP, or a private limited company? What is the right financial model for a bank loan application? How do you improve internal controls without slowing down operations? After thirty years and 22 industries, we understand how businesses work, where they tend to struggle, and what kind of professional guidance actually helps at each stage.",
+    description: "Beyond audit and compliance, businesses need guidance. How should a new business be structured for tax efficiency - as a proprietorship, a partnership, an LLP, or a private limited company? What is the right financial model for a bank loan application? How do you improve internal controls without slowing down operations? After 33 years and 22 industries, we understand how businesses work, where they tend to struggle, and what kind of professional guidance actually helps at each stage.",
     servicesInclude: [
       "Business structuring - choosing the right entity type (proprietorship, partnership, LLP, Pvt Ltd) based on tax implications, liability requirements, capital plans, and regulatory context",
       "Pre-audit review and financial cleanup - reviewing books before a statutory or bank audit to identify and resolve discrepancies",

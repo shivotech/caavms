@@ -241,7 +241,7 @@ const MobileMenu = () => {
                   <FaMapMarkerAlt className="mt-1.5" style={{ color: '#3FAFBF' }} />
                   <div>
                     <p className="font-semibold text-gray-900 mb-1.5">Bhopal Office</p>
-                    <p className="text-gray-600 leading-relaxed">3rd Floor 163, Rama Complex S-1, Near Axis Bank, Zone-1, MP Nagar, Bhopal</p>
+                    <p className="text-gray-600 leading-relaxed">Rama Complex, 163, Zone-1, S-I, 3rd Floor, M.P. Nagar, Bhopal (M.P.) 462011</p>
                   </div>
                 </div>
 
@@ -280,24 +280,32 @@ const MobileMenu = () => {
                   <FaPhone className="mt-1.5" style={{ color: '#3FAFBF' }} />
                   <div>
                     <p className="font-semibold text-gray-900 mb-1">Phone</p>
-                    <a href="tel:+919981416845" className="text-primary-600 hover:text-primary-700">
-                      +91 9981416845
+                    <a href="tel:07552555642" className="text-primary-600 hover:text-primary-700">
+                      0755-2555642
                     </a>
                   </div>
                 </div>
 
                 {/* Branches */}
-                <div className="grid grid-cols-[18px_1fr] items-start gap-3 text-sm py-4 border-t border-gray-100">
-                  <FaMapMarkerAlt className="mt-1.5" style={{ color: '#3FAFBF' }} />
-                  <div>
-                    <p className="font-semibold text-gray-900 mb-2">Our Branches</p>
-                    <div className="space-y-1.5" style={{ color: '#3FAFBF' }}>
-                      <p>• Indore</p>
-                      <p>• Mumbai</p>
-                      <p>• New Delhi</p>
-                    </div>
-                  </div>
-                </div>
+                {/* Branches */}
+<div className="grid grid-cols-[18px_1fr] items-start gap-3 text-sm py-4 border-t border-gray-100">
+  <FaMapMarkerAlt
+    className="mt-1.5"
+    style={{ color: '#3FAFBF' }}
+  />
+  <div>
+    <p className="font-semibold text-gray-900 mb-2">
+      Our Branches
+    </p>
+
+    <div className="space-y-1.5" style={{ color: '#3FAFBF' }}>
+      <p>• Indore</p>
+      <p>• Mumbai</p>
+      <p>• New Delhi</p>
+      <p>• Rajkot (Gujrat)</p>
+    </div>
+  </div>
+</div>
               </div>
 
               {/* Contact Button */}

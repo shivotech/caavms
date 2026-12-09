@@ -38,7 +38,7 @@ const PhotoGallery = () => {
             Photo Gallery
           </h1>
           <p className="text-gray-600 text-lg">
-            A visual journey showcasing our vibrant team culture, professional environment, and the people behind AVMS & ASSOCIATES LLP.
+            A visual journey showcasing our vibrant team culture, professional environment, and the people behind A V M S & ASSOCIATES.
           </p>
         </motion.div>
       </div>

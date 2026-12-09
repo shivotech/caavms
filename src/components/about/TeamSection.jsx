@@ -73,6 +73,7 @@ const TeamSection = () => {
                   <h3 className="text-3xl font-bold text-gray-900 mb-3">
                     {leadPartner.name}
                   </h3>
+                  <p className="text-sm text-gray-500 mb-3">{leadPartner.location || 'Bhopal (M.P.)'}</p>
                   <div className="flex flex-wrap gap-3">
                     {leadPartner.certifications.map((cert, index) => (
                       <span
@@ -166,11 +167,11 @@ const TeamSection = () => {
               <div className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-all hover:-translate-y-1 h-full">
                 {/* Member Image */}
                 <div className="relative aspect-[3/4] bg-gradient-to-br from-primary-100 to-primary-200">
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="w-full h-full object-cover"
-                  />
+                  {member.image ? (
+                    <img src={member.image} alt={member.name} className="w-full h-full object-cover" style={member.name === 'CA Archit Saxena' ? { objectPosition: 'center top' } : undefined} />
+                  ) : (
+                    <div className="w-full h-full flex items-center justify-center text-white text-6xl font-bold bg-gradient-to-br from-primary-700 to-cyan-600">DC</div>
+                  )}
                   {/* LinkedIn Icon */}
                   {member.linkedin && (
                     <a
@@ -193,6 +194,7 @@ const TeamSection = () => {
                   <p className="text-primary-600 font-semibold">
                     {member.designation}
                   </p>
+                  <p className="text-xs text-gray-500 mt-2">{member.location || 'Bhopal (M.P.)'}</p>
                 </div>
               </div>
             </motion.div>

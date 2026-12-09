@@ -5,7 +5,7 @@ import vinamraImage from '../../images/about us images/CA VINARMA SHRIVASTAVA.jp
 import architImage from '../../images/about us images/CA ARCHIT SAXENA.jpeg';
 import anujImage from '../../images/about us images/CA ANUJ JAIN.jpeg';
 import sakshiImage from '../../images/about us images/CA SAKSHI AGRAWAL.jpeg';
-import sudeepImage from '../../images/about us images/CA Sudeep Moitra.png';
+import dhavalImage from '../../images/about us images/CA DHAVAL CHABHADIYA.jpeg';
 import { FaLinkedin } from 'react-icons/fa';
 
 const TeamPreview = () => {
@@ -17,9 +17,10 @@ const TeamPreview = () => {
       name: "CA Anup Shrivastava",
       role: "Founding Partner",
       qualifications: ["B.Sc.", "FCA", "DISA (ICA)", "CISA (USA)", "FAFD", "CCAB", "Social Auditor"],
-      experience: "30+ years of experience in Information Systems Audit, Forensic Audit, and Banking Audit",
+      location: "Bhopal (M.P.)",
+      experience: "33+ years of experience in Information Systems Audit, Forensic Audit, and Banking Audit",
       image: anupImage,
-      linkedin: "#",
+      linkedin: "https://www.linkedin.com/in/anup-shrivastava-614801173?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       briefProfile: [
         "Founded the firm in 1993 and built one of Central India's most credential-rich audit practices.",
         "Holds the CISA certification from ISACA, USA - a globally recognized credential for IT systems, controls, and processes evaluation.",
@@ -27,24 +28,11 @@ const TeamPreview = () => {
       ]
     },
     {
-      id: 2,
-      name: "CA Sudeep Moitra",
-      role: "Senior Partner",
-      qualifications: ["B.Com", "FCA", "DISA (ICA)", "CCAB"],
-      experience: "21+ years specializing in Statutory Audit, System Audit, and Bank Audit",
-      image: sudeepImage,
-      linkedin: "https://www.linkedin.com/company/a-v-m-s-associates/",
-      briefProfile: [
-        "Specialized in Long-Form Audit Report (LFAR) for credit, investment, and treasury operations.",
-        "Expert in examining lending decisions, KYC compliance, bank-wide MIS systems, and RBI compliance frameworks.",
-        "Deep understanding of Reserve Bank of India's Master Directions on Statutory Central Auditors and Branch Auditors."
-      ]
-    },
-    {
       id: 3,
       name: "CA Sakshi Agrawal",
       role: "Partner",
       qualifications: ["B.Com", "FCA", "CCAB"],
+      location: "Bhopal (M.P.)",
       experience: "Expert in Income Tax Advisory, GST Compliance, and Corporate Law",
       image: sakshiImage,
       linkedin: "https://www.linkedin.com/company/a-v-m-s-associates/",
@@ -58,42 +46,64 @@ const TeamPreview = () => {
       id: 4,
       name: "CA Archit Saxena",
       role: "Partner",
-      qualifications: ["B.Com", "ACA"],
+      qualifications: ["B.Com", "ACA", "AICA Level-1"],
+      location: "Bhopal (M.P.)",
       experience: "Expert in due diligence, corporate restructuring, and M&A advisory",
       image: architImage,
       linkedin: "https://www.linkedin.com/in/ca-archit-saxena-430814282",
       briefProfile: [
         "Expertise in preparation of CMA data, projected financial statements, and detailed project reports to facilitate bank funding and strengthen financial planning.",
-        "Providing Professional assistance in company formation, ROC filings, annual compliance, and all matters related to MCA regulations",
-        "End-to-end services including income tax planning, return filing, assessment handling, and representation before authorities."
+        "Providing professional assistance in company formation, ROC filings, annual compliance, and all matters related to MCA regulations.",
+        "Comprehensive professional support under Direct and Indirect Taxes Laws and Regulations, including Income Tax, GST, TDS, and other allied tax compliances.",
+        "Advisory and compliance support in Corporate Laws, Audit, and Regulatory Matters to facilitate business growth and ensure statutory compliance."
       ]
     },
     {
       id: 5,
       name: "CA Anuj Jain",
       role: "Partner",
-      qualifications: ["B.Com", "ACA", "DISA (ICA)", "AICA Level-1"],
+      qualifications: ["B.Com", "FCA", "DISA (ICA)", "AICA Level-1"],
+      location: "Bhopal (M.P.)",
       experience: "Specialist in Tax Planning, Compliance, and Financial Advisory Services",
       image: anujImage,
       linkedin: "https://www.linkedin.com/in/ca-anuj-jain-182591225",
       briefProfile: [
-        "Provides comprehensive income tax advisory services to individuals, HUFs, partnership firms, LLPs, and companies under the Income-tax Act, 2025.",
-        "Represents clients before income tax authorities, including ITO, ACIT, DCIT, and CIT(A), in assessment and scrutiny proceedings.",
-        "Leverages data analytics capabilities, supported by DISA and AICA Level-1 certifications, to analyze large transactional datasets and enhance audit effectiveness."
+        "He leads key audit, taxation, and advisory engagements at AVMS & Associates. His audit practice covers statutory audits, bank and concurrent audits, stock and receivable audits, internal audits, and IT system reviews for public sector banks, cooperative institutions, and corporate entities.",
+        "A core area of his practice is GST compliance and litigation, where he represents clients before tax authorities and handles departmental notices, assessments, rectifications, and appellate proceedings.",
+        "He also works closely with startups and growing businesses, providing startup advisory and consultancy, income tax planning, financial structuring, and Detailed Project Reports (DPRs).",
+        "Focused on practical, compliance-driven execution, he integrates technology and automation into audit and tax workflows to deliver clear, reliable outcomes for clients."
       ]
     },
     {
       id: 6,
       name: "CA Vinamra Shrivastava",
       role: "Partner",
-      qualifications: ["B.Com", "ACA", "AICA Level-1"],
+      qualifications: ["B.Com", "FCA", "AICA Level-1"],
+      location: "Bhopal (M.P.)",
       experience: "Focused on Audit Services, Corporate Compliance, and Business Advisory",
       image: vinamraImage,
       linkedin: "https://www.linkedin.com/in/ca-vinamra-shrivastava-422ab6165",
       briefProfile: [
-        "Specializes in stock audits in connection with bank financing against inventory",
-        "Performs stock audits in accordance with RBI guidelines for clients across manufacturing, trading, and agribusiness sectors.",
-        "Undertakes management audits focused on assessing operational efficiency and control effectiveness."
+        "CA Vinamra Shrivastava is a Chartered Accountant with over 5 years of experience in audit, assurance, taxation and financial advisory.",
+        "As a Partner at A V M S & Associates, he leads audit assignments and provides strategic taxation and regulatory advisory.",
+        "His areas of expertise include statutory and internal audits, bank audits, GST and Income Tax matters, financial due diligence and risk assessment.",
+        "He adopts a practical, solution-oriented approach and is committed to professional integrity, quality service and lasting client relationships."
+      ]
+    }
+    ,{
+      id: 7,
+      name: "CA Dhaval Chabhadiya",
+      role: "Partner",
+      qualifications: ["B.Com", "M.Com", "ACA", "FAFD"],
+      location: "Rajkot (Gujrat)",
+      experience: "Statutory, tax, internal and bank concurrent audit, project finance and UAE VAT",
+      image: dhavalImage,
+      linkedin: "https://www.linkedin.com/in/ca-dhaval-chabhadiya-096213138/",
+      briefProfile: [
+        "Provides Statutory, Tax, Internal, and Bank Concurrent Audit services, including financial statement reviews, audit documentation, risk assessment, and regulatory compliance.",
+        "Assists clients with income tax and GST notices, assessment proceedings, scrutiny matters, and representation before relevant tax authorities, subject to applicable authorization.",
+        "Offers project finance consultancy, including CMA Data, financial projections and bank loan documentation.",
+        "UAE VAT return preparation, review, and filing, bookkeeping and accounting operations supported by professional expertise in audit."
       ]
     }
   ];
@@ -137,7 +147,8 @@ const TeamPreview = () => {
                 animate={{ rotateY: activeCard === member.id ? 180 : 0 }}
                 transition={{ type: 'spring', stiffness: 115, damping: 18, mass: 0.8 }}
                 style={{ transformStyle: 'preserve-3d' }}
-                onClick={() => setActiveCard(activeCard === member.id ? null : member.id)}
+                onHoverStart={() => setActiveCard(member.id)}
+                onHoverEnd={() => setActiveCard(null)}
                 role="button"
                 tabIndex={0}
                 onKeyDown={(event) => {
@@ -166,11 +177,11 @@ const TeamPreview = () => {
   </a>
 )}
                     <div className="h-1/2 aspect-square rounded-2xl overflow-hidden border-[3px] shadow-xl mb-4" style={{ borderColor: '#1B6575' }}>
-                      <img
-                        src={member.image}
-                        alt={member.name}
-                        className="w-full h-full object-cover"
-                      />
+                      {member.image ? (
+                        <img src={member.image} alt={member.name} className="w-full h-full object-cover" style={member.name === 'CA Archit Saxena' ? { objectPosition: 'center 18%' } : undefined} />
+                      ) : (
+                        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#1B6575] to-[#3FAFBF] text-white text-5xl font-bold">DC</div>
+                      )}
                     </div>
 
                     <h3 className="text-[1.52rem] leading-tight font-extrabold mb-1.5" style={{ color: '#1B6575' }}>
@@ -181,9 +192,8 @@ const TeamPreview = () => {
                       {member.role}
                     </p>
 
-                    <p className="text-sm text-slate-700 leading-7">
-                      {member.qualifications.join(', ')}
-                    </p>
+                    <p className="text-sm text-slate-700 leading-7">{member.qualifications.join(', ')}</p>
+                    <p className="text-xs font-semibold text-slate-500 mt-1">{member.location || 'Bhopal (M.P.)'}</p>
                   </div>
                 </div>
 

@@ -4,9 +4,9 @@
 export const keyCredentials = [
   {
     id: 1,
-    credential: "30+ Years",
+    credential: "33+ Years",
     description: "Of Professional Excellence",
-    detail: "More than thirty years of experience across audit, taxation, compliance, and financial advisory services",
+    detail: "More than 33 years of experience across audit, taxation, compliance, and financial advisory services",
     icon: "FaAward",
     iconColor: "text-secondary"
   },
@@ -60,7 +60,7 @@ export const professionalCertifications = [
 export const stats = [
   {
     id: 1,
-    number: "30+",
+    number: "33+",
     label: "Years of Experience",
     icon: "FaCalendarAlt"
   },
@@ -94,7 +94,7 @@ export const whyChooseAVMS = [
   {
     id: 2,
     title: "Multi-Industry Experience",
-    description: "Over 22 industries served in 30+ years - banking, government, manufacturing, NGOs, real estate, IT, and more",
+    description: "Over 22 industries served in 33+ years - banking, government, manufacturing, NGOs, real estate, IT, and more",
     icon: "FaChartLine"
   },
   {
